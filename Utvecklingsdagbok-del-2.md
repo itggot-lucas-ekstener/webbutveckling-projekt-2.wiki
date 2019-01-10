@@ -1,0 +1,2 @@
+# 2019
+Idag har jag gjort om hela min idé och gjort nya skisser. Skisserna gick dock ganska fort att göra så jag hann börja koda lite grann också. Jag hann göra skelettet till min sida. Utöver det har allt gått väldigt bra.
